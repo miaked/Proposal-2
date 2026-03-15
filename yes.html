@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YES! 💖💖💖</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="hearts-bg"></div>
+    <div class="sparkles"></div>
+    
+    <div class="container">
+        <div class="celebration-card">
+            <div class="trophy">🏆</div>
+            <h1 class="victory-text">
+                YAAAY FINALLY!!!<br>
+                <span class="love-you">I LOVE YOU SO MUCH BABY! 💕</span>
+            </h1>
+            <div class="fireworks">
+                <span>🎆</span><span>🎇</span><span>✨</span><span>💥</span>
+            </div>
+            <a href="index.html" class="btn btn-yes btn-restart">Try Again? 😏</a>
+        </div>
+    </div>
+
+    <script>
+        // EPIC CONFETTI EXPLOSION
+        setTimeout(() => {
+            confetti({
+                particleCount: 200,
+                spread: 120,
+                origin: { y: 0.6 }
+            });
+            confetti({
+                particleCount: 150,
+                angle: 60,
+                spread: 100,
+                origin: { x: 0 }
+            });
+            confetti({
+                particleCount: 150,
+                angle: 120,
+                spread: 100,
+                origin: { x: 1 }
+            });
+        }, 500);
+
+        // Continuous celebration
+        setInterval(() => {
+            confetti({
+                particleCount: 50,
+                angle: 60,
+                spread: 55,
+                origin: { x: 0 }
+            });
+            confetti({
+                particleCount: 50,
+                angle: 120,
+                spread: 55,
+                origin: { x: 1 }
+            });
+        }, 3000);
+    </script>
+</body>
+</html>
